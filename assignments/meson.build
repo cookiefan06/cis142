@@ -1,0 +1,8 @@
+executable('guessing', 'dylan_krecker_cis142_assignment2_guessing.cpp')
+executable('rps', 'dylan_krecker_cis142_assignment3_rps.cpp')
+executable('leap_year','dylan_krecker_cis142_assignment4_leap_year.cpp')
+executable('change', 'dylan_krecker_cis142_assignment5_change.cpp')
+executable('vowels', 'dylan_krecker_cis142_assignment6_vowels.cpp')
+executable('array_sum', 'dylan_krecker_cis142_assignment7_array_sum.cpp')
+executable('rental', 'dylan_krecker_cis142_assignment8_rental.cpp')
+executable('count_lines', 'dylan_krecker_cis142_assignment9_count_lines.cpp')
